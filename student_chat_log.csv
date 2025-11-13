@@ -1,0 +1,14 @@
+student_id,problem,student_answer,correct_answer,result,duration_seconds
+student1,Determine the perimeter of a square with side 13 cm.,64,52,wrong,12.65
+student1,Solve for x: 2x + 9 = 25.,x = 8,x = 8,correct,14.53
+student1,There are 5 red and 4 blue balls. What is the probability of picking two blue balls in two draws without replacement?,3,0.167,wrong,20.59
+student1,There are 5 red and 4 blue balls. What is the probability of picking two blue balls in two draws without replacement?,3,0.167,wrong,1.34
+student1,Calculate the area of a circle with radius 12 cm.,3,452.39,wrong,4.08
+student1,Solve for x: 3x + 7 = 19.,x = 4,x = 4,correct,9.37
+student1,There are 6 red and 4 blue balls. What is the probability of picking two blue balls in two draws without replacement?,4,0.133,wrong,7.81
+student1,There are 6 red and 4 blue balls. What is the probability of picking two blue balls in two draws without replacement?,4,0.133,wrong,1.25
+student1,What is the probability of drawing an ace from a standard deck of 52 cards?,3,0.077,wrong,3.96
+student1,A six-sided die is rolled once. What is the probability of getting an even number?,33,0.5,wrong,4.56
+student1,Find x if 4x + 5 = -11.,x = -4,x = -4,correct,9.44
+student1,Find x if 1x + 10 = 6.,0,x = -4,wrong,8.07
+student1,Find x if 1x + 10 = 6.,9,x = -4,wrong,12.9

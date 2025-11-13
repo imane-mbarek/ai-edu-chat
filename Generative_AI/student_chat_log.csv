@@ -1,0 +1,12 @@
+student_id,problem,student_answer,correct_answer,result,duration_seconds
+student1,Solve for x in the equation 7x - 7 = -14.,x = -1,x = -1,correct,8.9
+student1,Find x if 8x + 3 = -77.,3,x = -10,wrong,4.47
+student1,Find x if 8x + 3 = -77.,1,x = -10,wrong,3.86
+student1,Determine the perimeter of a square with side 10 cm.,40,40,correct,6.3
+student1,Solve for x in the equation 3x - 1 = 11.,2,x = 4,wrong,4.25
+student1,Solve for x: 5x + 1 = 11.,0,x = 2,wrong,3.61
+student1,Solve for x: 5x + 1 = 11.,0,x = 2,wrong,3.31
+student1,Calculate the area of a circle with radius 4 cm.,90,50.27,wrong,1.29
+student1,Calculate the area of a circle with radius 4 cm.,0,50.27,wrong,0.93
+student1,Solve for x: 7x + 6 = 69.,0,x = 9,wrong,32.39
+student1,Solve for x: 7x + 6 = 69.,0,x = 9,wrong,1.36
